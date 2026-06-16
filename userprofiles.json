@@ -1,0 +1,14 @@
+[
+  {
+    "HighRiskUsage": true,
+    "FocusArea": "Login"
+  },
+  {
+    "HighRiskUsage": false,
+    "FocusArea": "Search"
+  },
+  {
+    "HighRiskUsage": true,
+    "FocusArea": "Checkout"
+  }
+]

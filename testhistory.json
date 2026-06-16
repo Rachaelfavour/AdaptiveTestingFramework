@@ -1,0 +1,20 @@
+[
+  {
+    "TestName": "LoginTest",
+    "LastScore": 0.6669874590272773,
+    "Passed": false,
+    "RunCount": 57
+  },
+  {
+    "TestName": "CheckoutTest",
+    "LastScore": 0.4334771477776912,
+    "Passed": true,
+    "RunCount": 57
+  },
+  {
+    "TestName": "SearchTest",
+    "LastScore": 0.24131366068483248,
+    "Passed": true,
+    "RunCount": 57
+  }
+]
